@@ -1,0 +1,189 @@
+
+/* VAIHE 1: Sivun tausta ja yleinen ulkoasu */
+body {
+    background-color: #fff0f6;
+    background-image: url("img/parenmpi.jpeg");
+    background-repeat: repeat;
+    background-size: 250px;
+    font-family: Arial, sans-serif;
+    color: #2b2027;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+/* VAIHE 2: Pääotsikon ulkoasu */
+h1 {
+    background-color: #fff0f6;
+    color: #e60073;
+    border: 3px solid #ff69b4;
+    border-radius: 15px;
+    padding: 20px;
+    font-size: 32px;
+    text-align: center;
+}
+
+/* VAIHE 3: Tekstien ulkoasu */
+p {
+    background-color: #fff0f6;
+    color: #2b2027;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+label {
+    background-color: #fff0f6;
+    color: #2b2027;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* VAIHE 4: Syöttökentän ulkoasu */
+input,
+.form-control {
+    background-color: #fff0f6;
+    border: 2px solid #ff69b4;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+input:focus,
+.form-control:focus {
+    outline: none;
+    border-color: #e60073;
+    background-color: #fff0f6;
+    box-shadow: 0 0 5px #ff69b4;
+}
+
+/* VAIHE 5: Painikkeiden ulkoasu */
+button,
+.btn-primary {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover,
+.btn-primary:hover {
+    background-color: #e60073;
+    color: white;
+}
+
+.btn-primary:active {
+    background-color: #e60073 !important;
+}
+
+/* VAIHE 6: Listojen otsikot */
+h2 {
+    color: #e60073;
+    background-color: #fff0f6;
+    border: 3px solid #ff69b4;
+    border-radius: 15px 15px 0 0;
+    border-bottom: none;
+    padding: 12px;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 0;
+}
+
+/* VAIHE 7: Ostettavien ja ostettujen tuotteiden listat */
+#ostoslista,
+#ostetutTuotteet {
+    background-color: #fff0f6;
+    border: 3px solid #ff69b4;
+    border-radius: 0 0 15px 15px;
+    padding: 15px;
+    min-height: 40px;
+    margin-top: 0;
+}
+
+/* VAIHE 8: Yksittäisten tuotteiden ulkoasu */
+li {
+    background-color: #ff69b4;
+    color: white;
+    border-radius: 12px;
+    padding: 10px 15px;
+    margin: 8px 0;
+    width: fit-content;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    font-size: 18px;
+    list-style-type: none;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* VAIHE 9: Virheilmoituksen ulkoasu */
+#virhe {
+    background-color: transparent;
+    padding: 0;
+    color: red;
+}
+
+/* VAIHE 10: Ostosehdotusten ulkoasu */
+#ehdotukset {
+    background-color: #fff0f6;
+    border-radius: 15px;
+    margin: 15px 0;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Piilotetaan ehdotuslaatikko, jos se on tyhjä */
+#ehdotukset:empty {
+    display: none;
+}
+
+/* Ostosehdotusten painikkeet */
+#ehdotukset button {
+    background-color: #ffb6d9;
+    color: #2b2027;
+    border: 2px solid #ff69b4;
+}
+
+#ehdotukset button:hover {
+    background-color: #e60073;
+    color: white;
+}
+/* Tuotelaskurien ulkoasu */
+#ostettaviaMaara,
+#ostettujaMaara {
+    background-color: #e60073 !important;
+    font-size: 16px;
+    margin-left: 10px;
+}
+/* Edistymispalkin ulkoasu */
+#edistyminen {
+    background-color: #fff0f6;
+    border: 3px solid #ff69b4;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+#edistymisTeksti {
+    text-align: center;
+    color: #e60073;
+    margin-bottom: 10px;
+}
+
+.progress {
+    height: 25px;
+    background-color: #ffd1e7;
+    border-radius: 15px;
+}
+
+#edistymisPalkki {
+    background-color: #e60073;
+    font-size: 14px;
+}
